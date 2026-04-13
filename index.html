@@ -88,7 +88,12 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 20px;
+    }
+
+    .nav-logo-icon img {
+      width: 35px;
+      height: 35px;
+      object-fit: contain;
     }
 
     .nav-wordmark {
@@ -294,14 +299,22 @@
 
     /* ── MASCOT FLOAT ── */
     .hero-mascot {
-      font-size: 88px;
+      width: 88px;
+      height: 88px;
       margin-bottom: 20px;
       position: relative;
       z-index: 1;
       animation: mascotFloat 3s ease-in-out infinite, fadeUp 0.5s ease both;
       filter: drop-shadow(0 16px 40px rgba(157,78,221,0.2));
-      display: block;
-      text-align: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-mascot img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
     }
 
     @keyframes mascotFloat {
@@ -557,7 +570,18 @@
       white-space: nowrap;
     }
 
-    .plan-emoji { font-size: 36px; margin-bottom: 16px; display: block; }
+    .plan-emoji {
+      width: 36px;
+      height: 36px;
+      margin-bottom: 16px;
+      display: block;
+    }
+
+    .plan-emoji img {
+      width: 150%;
+      height: 150%;
+      object-fit: contain;
+    }
 
     .plan-name {
       font-family: var(--font-display);
@@ -709,7 +733,18 @@
       flex-wrap: wrap;
     }
 
-    .penny-big { font-size: 120px; animation: mascotFloat 3s ease-in-out infinite; flex-shrink: 0; }
+    .penny-big {
+      width: 120px;
+      height: 120px;
+      animation: mascotFloat 3s ease-in-out infinite;
+      flex-shrink: 0;
+    }
+
+    .penny-big img {
+      width: 150%;
+      height: 150%;
+      object-fit: contain;
+    }
 
     .penny-text-wrap { flex: 1; min-width: 260px; }
 
@@ -783,6 +818,16 @@
       color: var(--pp-text);
       letter-spacing: -0.4px;
       margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .footer-logo img {
+      width: 48px;
+      height: 48px;
+      object-fit: contain;
     }
 
     .footer-text {
@@ -853,7 +898,7 @@
       .steps-wrap::before { display: none; }
       .stat-item { padding: 24px 28px; }
       .penny-inner { flex-direction: column; gap: 32px; text-align: center; }
-      .penny-big { font-size: 80px; }
+      .penny-big { width: 80px; height: 80px; }
     }
 
     @media (max-width: 480px) {
@@ -867,7 +912,9 @@
   <!-- NAV -->
   <nav>
     <a href="#" class="nav-logo">
-      <div class="nav-logo-icon">🐿️</div>
+      <div class="nav-logo-icon">
+        <img src="logo.png" alt="PennyPocket Logo">
+      </div>
       <span class="nav-wordmark">PennyPocket</span>
     </a>
     <a href="#waitlist" class="nav-cta">Rejoindre la liste</a>
@@ -879,7 +926,13 @@
     <div class="hero-blob blob-2"></div>
     <div class="hero-blob blob-3"></div>
 
-    <div class="hero-mascot">🐿️</div>
+    <div class="hero-mascot">
+      <img src="logo.png" alt="Penny la mascotte" style="
+          width: 200px;
+          height: 200px;
+          padding-bottom: 10px;
+      ">
+    </div>
 
     <div class="hero-badge">
       <div class="hero-badge-dot"></div>
@@ -902,7 +955,7 @@
       </div>
       <div class="success-toast" id="heroSuccess">
         <span>✓</span>
-        <span>Parfait ! Penny vous préviendra en premier. 🐿️</span>
+        <span>Parfait ! Penny vous préviendra en premier. <img src="logo.png" alt="Penny" style="width: 18px; height: 18px; vertical-align: middle;"></span>
       </div>
       <p class="form-caption">🔒 Zéro spam. Juste un email quand on lance.</p>
     </div>
@@ -1009,7 +1062,9 @@
           <p class="feature-desc">Définissez vos objectifs, suivez leur progression et recevez des alertes intelligentes avant de dépasser vos budgets.</p>
         </div>
         <div class="feature-card amber reveal">
-          <div class="feature-icon amber">🐿️</div>
+          <div class="feature-icon amber">
+            <img src="logo.png" alt="Penny" style="width: 32px; height: 32px;">
+          </div>
           <h3 class="feature-title">Penny, votre mascotte</h3>
           <p class="feature-desc">Un écureuil bienveillant qui vous accompagne, vous félicite et vous alerte — rendre la finance fun, c'est possible.</p>
         </div>
@@ -1058,7 +1113,9 @@
       <div class="plans-grid">
         <!-- BASIC -->
         <div class="plan-card reveal">
-          <span class="plan-emoji">🐿️</span>
+          <div class="plan-emoji">
+            <img src="logo.png" alt="Penny">
+          </div>
           <div class="plan-name">Basic</div>
           <div class="plan-tagline">"Je veux juste noter ce que je dépense"</div>
           <div class="plan-price"><span class="free">Gratuit</span></div>
@@ -1067,13 +1124,15 @@
           <div class="plan-feature"><div class="plan-check"><svg viewBox="0 0 12 12" fill="none"><polyline points="2,6 5,9 10,3" stroke="#2EC4A0" stroke-width="2" stroke-linecap="round"/></svg></div>Saisie manuelle des dépenses</div>
           <div class="plan-feature"><div class="plan-check"><svg viewBox="0 0 12 12" fill="none"><polyline points="2,6 5,9 10,3" stroke="#2EC4A0" stroke-width="2" stroke-linecap="round"/></svg></div>Graphiques de base</div>
           <div class="plan-feature"><div class="plan-check"><svg viewBox="0 0 12 12" fill="none"><polyline points="2,6 5,9 10,3" stroke="#2EC4A0" stroke-width="2" stroke-linecap="round"/></svg></div>Catégories personnalisables</div>
-          <div class="plan-feature"><div class="plan-check"><svg viewBox="0 0 12 12" fill="none"><polyline points="2,6 5,9 10,3" stroke="#2EC4A0" stroke-width="2" stroke-linecap="round"/></svg></div>Penny la mascotte 🐿️</div>
+          <div class="plan-feature"><div class="plan-check"><svg viewBox="0 0 12 12" fill="none"><polyline points="2,6 5,9 10,3" stroke="#2EC4A0" stroke-width="2" stroke-linecap="round"/></svg></div>Penny la mascotte <img src="logo.png" alt="Penny" style="width: 16px; height: 16px; display: inline; vertical-align: middle;"></div>
         </div>
 
         <!-- SMART -->
         <div class="plan-card featured reveal">
           <div class="plan-featured-badge">⭐ Le plus populaire</div>
-          <span class="plan-emoji">🧠</span>
+          <div class="plan-emoji">
+            <img src="logo.png" alt="Smart Penny">
+          </div>
           <div class="plan-name">Smart</div>
           <div class="plan-tagline">"Je veux que tout soit automatique"</div>
           <div class="plan-price">4,99€</div>
@@ -1088,7 +1147,9 @@
 
         <!-- AI -->
         <div class="plan-card reveal">
-          <span class="plan-emoji">🤖</span>
+          <div class="plan-emoji">
+            <img src="logo.png" alt="AI Penny">
+          </div>
           <div class="plan-name">AI</div>
           <div class="plan-tagline">"Je veux qu'on me conseille"</div>
           <div class="plan-price">9,99€</div>
@@ -1107,7 +1168,9 @@
   <!-- PENNY SECTION -->
   <section class="penny-section">
     <div class="penny-inner">
-      <div class="penny-big">🐿️</div>
+      <div class="penny-big">
+        <img src="logo.png" alt="Penny l'écureuil">
+      </div>
       <div class="penny-text-wrap">
         <p class="penny-quote">
           "Tu as dépensé <em>47€ de plus</em> en restaurants ce mois-ci. Je te montre comment rééquilibrer ça ?"
@@ -1128,7 +1191,7 @@
     <div class="email-form-wrap reveal" style="margin: 0 auto; display: flex; flex-direction: column; align-items: center;">
       <div class="email-form" id="ctaForm">
         <input type="email" id="ctaEmail" placeholder="votre@email.com" autocomplete="email" />
-        <button onclick="submitEmail('ctaEmail', 'ctaForm', 'ctaSuccess')">Je veux être notifié 🐿️</button>
+        <button onclick="submitEmail('ctaEmail', 'ctaForm', 'ctaSuccess')">Je veux être notifié <img src="logo.png" alt="Penny" style="width: 16px; height: 16px; vertical-align: middle;"></button>
       </div>
       <div class="success-toast" id="ctaSuccess">
         <span>✓</span>
@@ -1140,7 +1203,10 @@
 
   <!-- FOOTER -->
   <footer>
-    <div class="footer-logo">🐿️ PennyPocket</div>
+    <div class="footer-logo">
+      <img src="logo.png" alt="PennyPocket">
+      PennyPocket
+    </div>
     <p class="footer-text">
       Votre budget personnel, enfin simple et amusant.<br>
       Fait avec ❤️ en France · © 2025 PennyPocket
